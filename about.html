@@ -1,0 +1,315 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — DANU Irish Cream Liqueur</title>
+  <meta name="description" content="Real. Warm. Worth it. Learn about DANU Irish Cream and how to stock it in your market." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="danu.css">
+</head>
+<body>
+
+  <!-- ── NAVIGATION ────────────────────────────────────────── -->
+  <nav class="nav scrolled" id="mainNav">
+    <a href="index.html" class="nav__logo" aria-label="DANU Home">
+      <img src="assets/images/logo-white.png" alt="DANU Irish Cream" class="logo-light" width="120" height="34">
+      <img src="assets/images/logo-gold.png" alt="DANU Irish Cream" class="logo-scrolled" width="120" height="34">
+    </a>
+    <ul class="nav__links">
+      <li><a href="our-cream.html">Our Cream</a></li>
+      <li><a href="cocktails.html">Serves</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="nav__mobile" id="mobileMenu">
+    <a href="our-cream.html" onclick="closeMenu()">Our Cream</a>
+    <a href="cocktails.html" onclick="closeMenu()">Serves</a>
+    <a href="about.html" onclick="closeMenu()">About</a>
+  </div>
+
+  <!-- ── PAGE HERO ─────────────────────────────────────────── -->
+  <div class="page-hero">
+    <div class="page-hero__stripe"></div>
+    <div class="container page-hero__content">
+      <span class="eyebrow reveal">The brand</span>
+      <h1 class="reveal">Real. Warm.<br>Worth it.</h1>
+      <span class="line-h reveal reveal-delay-1"></span>
+      <p class="reveal reveal-delay-2">
+        An Irish cream liqueur made with real ingredients, a clear point of view, and a taste people return to.
+      </p>
+    </div>
+  </div>
+
+  <!-- ── OUR BRAND ──────────────────────────────────────────── -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="split-grid">
+        <div class="img-frame reveal">
+          <img src="assets/images/about.jpg" alt="DANU brand story">
+        </div>
+        <div>
+          <span class="eyebrow reveal">Our brand</span>
+          <h2 class="reveal" style="margin-bottom:8px;">A brand that<br>knows what it is.</h2>
+          <span class="line-h reveal reveal-delay-1"></span>
+          <p class="reveal reveal-delay-1" style="color:var(--dark-mid); margin-bottom:20px;">
+            DANU is made with real dairy cream from County Cavan and fine Irish whiskey, produced in Ireland. The ingredients are traceable. The origin is real.
+          </p>
+          <p class="reveal reveal-delay-2" style="color:var(--dark-mid); margin-bottom:12px;">
+            DANU belongs in the moments you already have: after dinner, evenings with people you chose to be with, and the quiet moments that don't need an occasion at all.
+          </p>
+          <p class="reveal reveal-delay-2" style="color:var(--dark-dim); margin-bottom:0;">
+            Stay a little longer.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BADGE DIVIDER ─────────────────────────────────────── -->
+  <div class="badge-divider">
+    <span class="badge-divider__line"></span>
+    <svg class="badge-divider__mark" viewBox="0 0 100 60" fill="none" aria-hidden="true">
+      <path d="M8 57 A42 42 0 0 1 92 57" stroke="currentColor" stroke-width="1"/>
+      <path d="M17 57 A33 33 0 0 1 83 57" stroke="currentColor" stroke-width="0.5" opacity="0.6"/>
+      <defs><path id="arc-e" d="M13 56 A37 37 0 0 1 87 56"/></defs>
+      <text font-family="Georgia,serif" font-size="7" fill="currentColor" letter-spacing="0.8">
+        <textPath href="#arc-e" startOffset="50%" text-anchor="middle">PRODUCT of IRELAND</textPath>
+      </text>
+      <text x="50" y="40" font-family="Georgia,serif" font-size="6" fill="currentColor" text-anchor="middle" font-style="italic">est.</text>
+      <text x="50" y="51" font-family="Georgia,serif" font-size="8" fill="currentColor" text-anchor="middle">2025</text>
+    </svg>
+    <span class="badge-divider__line"></span>
+  </div>
+
+  <!-- ── BRAND PILLARS ──────────────────────────────────────── -->
+  <section class="section section-stripes">
+    <div class="container">
+      <div class="text-center mb-48">
+        <span class="eyebrow reveal">Brand values</span>
+        <h2 class="reveal">What we stand for.</h2>
+      </div>
+      <div class="pillars">
+        <div class="pillar reveal">
+          <h3>Real.</h3>
+          <p>Real Irish cream. Real Irish whiskey. Made in Ireland.</p>
+        </div>
+        <div class="pillar reveal reveal-delay-1">
+          <h3>Warm.</h3>
+          <p>DANU belongs in relaxed, unhurried moments.</p>
+        </div>
+        <div class="pillar reveal reveal-delay-2">
+          <h3>Worth it.</h3>
+          <p>Premium in feeling. Approachable in price. Easy to choose again.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHY RETAILERS ──────────────────────────────────────── -->
+  <section class="section section-cream" id="trade">
+    <div class="container">
+      <div class="text-center mb-48">
+        <span class="eyebrow reveal">For retailers &amp; distributors</span>
+        <h2 class="reveal">Why DANU<br>works.</h2>
+        <span class="line-h line-h--center reveal reveal-delay-1"></span>
+        <p class="reveal reveal-delay-2 max-560 mx-auto" style="color:var(--dark-mid);">
+          A contemporary Irish cream brand built for the right consumer, with the right positioning, in the right markets.
+        </p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item reveal">
+          <h4>Clear positioning</h4>
+          <p>A contemporary Irish cream brand with authentic provenance, elevated presentation, and accessible pricing.</p>
+        </div>
+        <div class="why-item reveal reveal-delay-1">
+          <h4>Strong consumer fit</h4>
+          <p>Built for modern consumers looking for products that feel thoughtful, premium, and easy to choose.</p>
+        </div>
+        <div class="why-item reveal">
+          <h4>Multiple purchase occasions</h4>
+          <p>DANU works across self-indulgence, gifting, and social occasions, creating stronger repeat potential beyond seasonal moments.</p>
+        </div>
+        <div class="why-item reveal reveal-delay-1">
+          <h4>Market opportunity</h4>
+          <p>Cream liqueurs remain underdeveloped across many markets. DANU enters with a differentiated identity and clear emotional positioning.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MARKET STATS ───────────────────────────────────────── -->
+  <div class="stats-row">
+    <div class="stat-item reveal">
+      <div class="stat-item__value" style="font-size:clamp(1.6rem,3vw,3rem);">−10<span>%</span></div>
+      <div class="stat-item__label">vs. Category Leader Price</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-1">
+      <div class="stat-item__value" style="font-size:clamp(1.4rem,2.5vw,2.4rem);">25–40</div>
+      <div class="stat-item__label">Primary Consumer Age</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-2">
+      <div class="stat-item__value" style="font-size:clamp(1.4rem,2.2vw,2.2rem);">GE &amp; EE</div>
+      <div class="stat-item__label">Target Markets</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-3">
+      <div class="stat-item__value" style="font-size:clamp(1.4rem,2.2vw,2.2rem);">Real</div>
+      <div class="stat-item__label">Ingredients, Provenance</div>
+    </div>
+  </div>
+
+  <!-- ── INQUIRY FORM ───────────────────────────────────────── -->
+  <section class="section section-velvet">
+    <div class="container">
+      <div class="text-center mb-48">
+        <span class="eyebrow reveal">Get in touch</span>
+        <h2 class="reveal">Interested in<br>stocking DANU?</h2>
+        <span class="line-h line-h--center reveal reveal-delay-1"></span>
+        <p class="reveal reveal-delay-2 max-560 mx-auto" style="color:var(--dark-mid);">
+          We're building distribution across Georgia and Eastern Europe. If you're a retailer, distributor, or on-trade venue looking for a brand that stands out, let's talk.
+        </p>
+      </div>
+
+      <form class="inquiry-form reveal reveal-delay-1" id="inquiryForm" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label for="company">Company Name</label>
+            <input type="text" id="company" name="company" placeholder="Your company" autocomplete="organization" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="role">Role</label>
+            <select id="role" name="role" required>
+              <option value="" disabled selected>Select your role</option>
+              <option value="distributor">Distributor</option>
+              <option value="retailer">Retailer</option>
+              <option value="on-trade">On-Trade Venue</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="location">Location / Market</label>
+            <input type="text" id="location" name="location" placeholder="e.g. Tbilisi, Georgia" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone <span style="opacity:0.5; font-size:0.9em;">(optional)</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="+995 ..." autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message / Questions</label>
+          <textarea id="message" name="message" placeholder="Tell us about your market, your business, or what you'd like to know about DANU."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-dark form-submit">Start a Conversation</button>
+      </form>
+
+      <!-- Success state -->
+      <div id="formSuccess" style="display:none; text-align:center; padding:60px 0;" class="reveal">
+        <p class="display-script" style="font-size:3.5rem; color:var(--gold-dark); margin-bottom:16px;">Thank you.</p>
+        <p style="color:var(--dark-mid); max-width:400px; margin:0 auto;">We'll be in touch within 48 hours.</p>
+      </div>
+
+      <!-- Direct contact -->
+      <div style="text-align:center; margin-top:48px; padding-top:48px; border-top:1px solid rgba(58,35,21,0.1);">
+        <p style="font-size:0.68rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--dark-dim); margin-bottom:12px; font-family:Arial,sans-serif;">Or reach us directly</p>
+        <a href="mailto:hello@danuirishcream.com" style="font-family:'Cormorant Garamond',Georgia,serif; font-size:1.3rem; font-style:italic; color:var(--dark); text-decoration:none; border-bottom:1px solid var(--gold); padding-bottom:2px;">hello@danuirishcream.com</a>
+        <p style="font-size:0.78rem; color:var(--dark-dim); margin-top:12px;">Response time: 48 hours</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="assets/images/logo-white.png" alt="DANU">
+        <p>Real dairy cream from County Cavan. Fine Irish whiskey. Made in Ireland.</p>
+        <div class="footer__tagline">Smoother Moments.</div>
+      </div>
+      <div class="footer__col">
+        <h5>Discover</h5>
+        <ul>
+          <li><a href="our-cream.html">Our Cream</a></li>
+          <li><a href="cocktails.html">Serves</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>About</h5>
+        <ul>
+          <li><a href="about.html">Brand Story</a></li>
+          <li><a href="about.html#trade">Stock DANU</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Socials</h5>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2024 DANU Irish Cream. All Rights Reserved.</p>
+      <p>Drink Responsibly.</p>
+    </div>
+    <p class="footer__warning">
+      DANU Irish Cream Liqueur. 17% ALC/VOL. Drink responsibly. This site is intended for adults of legal drinking age only. Do not share with anyone under the legal drinking age.
+    </p>
+  </footer>
+
+  <script>
+    // Nav is always cream on this page — no scroll toggle needed
+
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    function closeMenu() {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    hamburger.addEventListener('click', () => {
+      const open = hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('inquiryForm').style.display = 'none';
+      const success = document.getElementById('formSuccess');
+      success.style.display = 'block';
+      setTimeout(() => success.classList.add('visible'), 50);
+    }
+
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

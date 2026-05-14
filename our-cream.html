@@ -1,0 +1,248 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Cream — DANU Irish Cream Liqueur</title>
+  <meta name="description" content="Real dairy cream from County Cavan. Fine Irish whiskey. Made in Ireland. This is DANU." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="danu.css">
+</head>
+<body>
+
+  <!-- ── NAVIGATION ────────────────────────────────────────── -->
+  <nav class="nav scrolled" id="mainNav">
+    <a href="index.html" class="nav__logo" aria-label="DANU Home">
+      <img src="assets/images/logo-white.png" alt="DANU Irish Cream" class="logo-light" width="120" height="34">
+      <img src="assets/images/logo-gold.png" alt="DANU Irish Cream" class="logo-scrolled" width="120" height="34">
+    </a>
+    <ul class="nav__links">
+      <li><a href="our-cream.html" class="active">Our Cream</a></li>
+      <li><a href="cocktails.html">Serves</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="nav__mobile" id="mobileMenu">
+    <a href="our-cream.html" onclick="closeMenu()">Our Cream</a>
+    <a href="cocktails.html" onclick="closeMenu()">Serves</a>
+    <a href="about.html" onclick="closeMenu()">About</a>
+  </div>
+
+  <!-- ── PAGE HERO ─────────────────────────────────────────── -->
+  <div class="page-hero">
+    <div class="page-hero__stripe"></div>
+    <div class="container page-hero__content">
+      <span class="eyebrow reveal">Real Irish Cream</span>
+      <h1 class="reveal">What DANU is.</h1>
+      <span class="line-h reveal reveal-delay-1"></span>
+      <p class="reveal reveal-delay-2">
+        Warm, smooth, and quietly confident. An Irish cream built around taste, atmosphere, and the moments people actually want to repeat.
+      </p>
+    </div>
+  </div>
+
+  <!-- ── WHAT IS DANU ───────────────────────────────────────── -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="split-grid">
+        <div class="img-frame reveal">
+          <img src="assets/images/bottle-danu.png" alt="DANU Irish Cream Liqueur">
+        </div>
+        <div>
+          <span class="eyebrow reveal">The product</span>
+          <h2 class="reveal" style="margin-bottom:8px;">Real Irish<br>Cream Liqueur.</h2>
+          <span class="line-h reveal reveal-delay-1"></span>
+          <p class="reveal reveal-delay-1" style="color:var(--dark-mid); margin-bottom:20px;">
+            Smooth from the first sip, rich enough to linger. DANU balances warmth, texture, and depth without becoming heavy.
+          </p>
+          <p class="reveal reveal-delay-2" style="color:var(--dark-mid); margin-bottom:36px;">
+            Designed for slower evenings, easy hosting, and the kind of bottle people naturally reach for again.
+          </p>
+          <a href="cocktails.html" class="btn btn-dark reveal reveal-delay-3">See How to Enjoy It</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── THE REAL STORY ─────────────────────────────────────── -->
+  <section class="section section-dark">
+    <div class="container">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:clamp(48px,8vw,120px); align-items:center;">
+        <div>
+          <span class="eyebrow reveal">The real story</span>
+          <h2 class="reveal" style="margin-bottom:32px;">Built for the moments<br>that stay a little longer.</h2>
+          <p class="reveal reveal-delay-1" style="color:rgba(245,239,229,0.65); margin-bottom:20px;">
+            Texture that feels smooth without becoming overly sweet. A finish that stays warm and rounded.
+          </p>
+          <p class="reveal reveal-delay-2" style="color:rgba(245,239,229,0.45);">
+            Balanced enough to drink neat, over ice, or slowly through the evening.
+          </p>
+        </div>
+        <div style="text-align:center;" class="reveal reveal-delay-1">
+          <!-- Geometric centrepiece -->
+          <div style="position:relative; display:inline-block; padding:40px;">
+            <div style="width:260px; height:260px; border:1px solid rgba(234,222,166,0.2); border-radius:50%; display:flex; align-items:center; justify-content:center; position:relative;">
+              <div style="position:absolute; inset:20px; border:1px solid rgba(234,222,166,0.1); border-radius:50%;"></div>
+              <div style="position:relative; z-index:1; text-align:center;">
+                <p class="display-script" style="font-size:3.5rem; color:var(--gold-pale); line-height:1;">Danu</p>
+                <p style="font-size:0.6rem; letter-spacing:0.28em; text-transform:uppercase; color:rgba(234,222,166,0.45); margin-top:8px; font-family:Arial,sans-serif;">Irish Cream</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <style>
+      @media (max-width: 900px) {
+        .real-story-grid { grid-template-columns: 1fr !important; }
+      }
+    </style>
+  </section>
+
+  <!-- ── STATS ─────────────────────────────────────────────── -->
+  <div class="stats-row">
+    <div class="stat-item reveal">
+      <div class="stat-item__value">17<span>%</span></div>
+      <div class="stat-item__label">Alcohol by Volume</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-1">
+      <div class="stat-item__value">100<span>%</span></div>
+      <div class="stat-item__label">Made in Ireland</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-2">
+      <div class="stat-item__value" style="font-size:clamp(1.6rem,3vw,2.8rem);">Cavan</div>
+      <div class="stat-item__label">Dairy Origin</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-3">
+      <div class="stat-item__value" style="font-size:clamp(1.5rem,2.5vw,2.4rem);">Real</div>
+      <div class="stat-item__label">Ingredients, Always</div>
+    </div>
+  </div>
+
+  <!-- ── BADGE DIVIDER ─────────────────────────────────────── -->
+  <div class="badge-divider">
+    <span class="badge-divider__line"></span>
+    <svg class="badge-divider__mark" viewBox="0 0 100 60" fill="none" aria-hidden="true">
+      <path d="M8 57 A42 42 0 0 1 92 57" stroke="currentColor" stroke-width="1"/>
+      <path d="M17 57 A33 33 0 0 1 83 57" stroke="currentColor" stroke-width="0.5" opacity="0.6"/>
+      <defs><path id="arc-d" d="M13 56 A37 37 0 0 1 87 56"/></defs>
+      <text font-family="Georgia,serif" font-size="7" fill="currentColor" letter-spacing="0.8">
+        <textPath href="#arc-d" startOffset="50%" text-anchor="middle">PRODUCT of IRELAND</textPath>
+      </text>
+      <text x="50" y="40" font-family="Georgia,serif" font-size="6" fill="currentColor" text-anchor="middle" font-style="italic">est.</text>
+      <text x="50" y="51" font-family="Georgia,serif" font-size="8" fill="currentColor" text-anchor="middle">2025</text>
+    </svg>
+    <span class="badge-divider__line"></span>
+  </div>
+
+  <!-- ── WHY DANU PILLARS ───────────────────────────────────── -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:64px;">
+        <span class="eyebrow reveal">Why DANU</span>
+        <h2 class="reveal">Real. Warm.<br>Worth it.</h2>
+      </div>
+      <div class="pillars">
+        <div class="pillar reveal">
+          <h3>Real.</h3>
+          <p>Authentic Irish production. County Cavan dairy. Fine Irish whiskey.</p>
+        </div>
+        <div class="pillar reveal reveal-delay-1">
+          <h3>Warm.</h3>
+          <p>Built for relaxed evenings, close conversations, and the kind of atmosphere people want to stay inside.</p>
+        </div>
+        <div class="pillar reveal reveal-delay-2">
+          <h3>Worth it.</h3>
+          <p>Premium in feeling. Approachable enough to become part of everyday rituals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ───────────────────────────────────────────────── -->
+  <section class="section section-dark" style="text-align:center;">
+    <div class="container">
+      <span class="eyebrow reveal">Next</span>
+      <h2 class="reveal" style="margin-bottom:24px;">See what<br>to make with it.</h2>
+      <span class="line-h line-h--center reveal reveal-delay-1" style="background:rgba(234,222,166,0.3);"></span>
+      <p class="reveal reveal-delay-1" style="max-width:420px; margin:0 auto 40px; font-size:clamp(1rem,1.3vw,1.1rem);">
+        Classic serves, slow pours, and a few favourites.
+      </p>
+      <a href="cocktails.html" class="btn btn-gold reveal reveal-delay-2">Explore Serves</a>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="assets/images/logo-white.png" alt="DANU">
+        <p>Real dairy cream from County Cavan. Fine Irish whiskey. Made in Ireland.</p>
+        <div class="footer__tagline">Smoother Moments.</div>
+      </div>
+      <div class="footer__col">
+        <h5>Discover</h5>
+        <ul>
+          <li><a href="our-cream.html">Our Cream</a></li>
+          <li><a href="cocktails.html">Serves</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>About</h5>
+        <ul>
+          <li><a href="about.html">Brand Story</a></li>
+          <li><a href="about.html#trade">Stock DANU</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Socials</h5>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2024 DANU Irish Cream. All Rights Reserved.</p>
+      <p>Drink Responsibly.</p>
+    </div>
+    <p class="footer__warning">
+      DANU Irish Cream Liqueur. 17% ALC/VOL. Drink responsibly. This site is intended for adults of legal drinking age only. Do not share with anyone under the legal drinking age.
+    </p>
+  </footer>
+
+  <script>
+    // Nav is always cream on this page — no scroll toggle needed
+
+    // Hamburger
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    function closeMenu() {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    hamburger.addEventListener('click', () => {
+      const open = hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+
+    // Reveal on scroll
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serves — DANU Irish Cream Liqueur</title>
+  <meta name="description" content="A million ways to have it. On ice, in coffee, with friends, neat, and however you pour it. Share yours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="danu.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- ── NAVIGATION ────────────────────────────────────────── -->
+  <nav class="nav scrolled" id="mainNav">
+    <a href="index.html" class="nav__logo" aria-label="DANU Home">
+      <img src="assets/images/logo-danu.png" alt="DANU Irish Cream" class="logo-light" width="120" height="34">
+      <img src="assets/images/logo-gold.png" alt="DANU Irish Cream" class="logo-scrolled" width="120" height="34">
+    </a>
+    <ul class="nav__links">
+      <li><a href="our-cream.html">Our Cream</a></li>
+      <li><a href="cocktails.html" class="active">Serves</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav__mobile" id="mobileMenu">
+    <a href="our-cream.html" onclick="closeMenu()">Our Cream</a>
+    <a href="cocktails.html" onclick="closeMenu()">Serves</a>
+    <a href="about.html" onclick="closeMenu()">About</a>
+  </div>
+
+  <!-- ── SIGNATURE SERVE HERO ──────────────────────────────── -->
+  <main id="main-content">
+  <h1 class="sr-only">Serves: Ways to enjoy DANU Irish Cream</h1>
+  <div style="padding-top:72px; background:var(--cream);">
+    <div class="cocktail-hero">
+      <div class="cocktail-hero__img">
+        <img src="assets/images/serve-on-the-rocks.png" alt="DANU Irish Cream on ice" fetchpriority="high">
+      </div>
+      <div class="cocktail-hero__body">
+        <span class="eyebrow reveal">The signature serve</span>
+        <h2 class="reveal" style="margin-bottom:12px;">DANU on ice.</h2>
+<p class="reveal reveal-delay-2" style="font-size:0.82rem; color:rgba(245,239,229,0.4); margin-bottom:20px;">
+          No garnish. No occasion required.
+        </p>
+        <div class="details-list reveal reveal-delay-2" style="margin:0;">
+          <div class="details-item" style="border-color:rgba(245,239,229,0.08); padding:8px 0;">
+            <span class="details-item__label" style="color:var(--gold-pale);">Pour</span>
+            <span class="details-item__value" style="color:rgba(245,239,229,0.65); font-size:0.85rem;">50ml DANU Irish Cream</span>
+          </div>
+          <div class="details-item" style="border-color:rgba(245,239,229,0.08); padding:8px 0;">
+            <span class="details-item__label" style="color:var(--gold-pale);">Glass</span>
+            <span class="details-item__value" style="color:rgba(245,239,229,0.65); font-size:0.85rem;">Rocks glass or wide tumbler</span>
+          </div>
+          <div class="details-item" style="border-color:rgba(245,239,229,0.08); padding:8px 0;">
+            <span class="details-item__label" style="color:var(--gold-pale);">Ice</span>
+            <span class="details-item__value" style="color:rgba(245,239,229,0.65); font-size:0.85rem;">Two cubes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── BRAND STRIP ───────────────────────────────────────── -->
+  <div class="brand-strip">
+    <div class="brand-strip__track">
+      <span>Your Pour</span><span class="dot">·</span>
+      <span>On the Rocks</span><span class="dot">·</span>
+      <span>In Your Coffee</span><span class="dot">·</span>
+      <span>Neat</span><span class="dot">·</span>
+      <span>After Dinner</span><span class="dot">·</span>
+      <span>Your Way</span><span class="dot">·</span>
+      <span>With Friends</span><span class="dot">·</span>
+      <span>A Million Ways</span><span class="dot">·</span>
+      <span>Your Pour</span><span class="dot">·</span>
+      <span>On the Rocks</span><span class="dot">·</span>
+      <span>In Your Coffee</span><span class="dot">·</span>
+      <span>Neat</span><span class="dot">·</span>
+      <span>After Dinner</span><span class="dot">·</span>
+      <span>Your Way</span><span class="dot">·</span>
+      <span>With Friends</span><span class="dot">·</span>
+      <span>A Million Ways</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ── SERVES SLIDER ─────────────────────────────────────── -->
+  <div class="serves-slider-wrap">
+
+    <!-- Intro line above slider -->
+    <div class="container" style="padding-top:clamp(48px,6vw,80px); padding-bottom:36px; display:flex; align-items:flex-end; justify-content:space-between; gap:24px; flex-wrap:wrap;">
+      <div>
+        <span class="eyebrow reveal">Your pour</span>
+        <h2 class="reveal" style="margin-bottom:0;">A million ways<br>to have it.</h2>
+      </div>
+      <p class="reveal reveal-delay-1" style="max-width:340px; color:var(--dark-mid); font-size:0.9rem; margin-bottom:4px;">
+        These are a few favourites. Yours might look different.
+      </p>
+    </div>
+
+    <!-- The slider -->
+    <div class="serves-slider" id="servesSlider" role="list" aria-label="Ways to enjoy DANU">
+
+      <!-- ① Intro text card -->
+      <div class="serve-intro-card" role="listitem">
+        <p class="display-script" style="font-size:clamp(2.8rem,5vw,4.2rem); color:rgba(245,239,229,0.18); line-height:1; position:absolute; top:28px; left:24px; pointer-events:none;" aria-hidden="true">Danu</p>
+        <span class="eyebrow" style="color:var(--gold); margin-bottom:12px;">The favourites</span>
+        <p style="font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(1.5rem,2.5vw,2rem); font-style:italic; color:var(--cream); line-height:1.15; margin-bottom:20px;">The ones people keep coming back to.</p>
+        <p style="font-size:0.68rem; color:rgba(245,239,229,0.35); letter-spacing:0.16em; font-family:Arial,sans-serif; text-transform:uppercase;">Drag to explore →</p>
+      </div>
+
+      <!-- ② On the Rocks -->
+      <div class="serve-card" role="listitem">
+        <img class="serve-card__img" src="assets/images/serve-on-the-rocks.png" alt="DANU on the rocks" loading="lazy">
+        <div class="serve-card__footer">
+          <span class="serve-card__name">On the Rocks</span>
+          <span class="serve-card__line">The one everyone comes back to.</span>
+        </div>
+        <div class="serve-card__overlay" aria-hidden="true">
+          <span class="serve-card__overlay-title">How to have it</span>
+          <span class="serve-card__overlay-name">On the Rocks</span>
+          <div class="serve-card__overlay-steps">
+            <span class="serve-card__overlay-step">50ml DANU Irish Cream</span>
+            <span class="serve-card__overlay-step">Two cubes of ice</span>
+            <span class="serve-card__overlay-step">Wide rocks glass</span>
+            <span class="serve-card__overlay-step">No garnish needed</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ③ Cavan Coffee -->
+      <div class="serve-card" role="listitem">
+        <img class="serve-card__img" src="assets/images/serve-cavan-coffee.png" alt="Cavan Coffee" loading="lazy">
+        <div class="serve-card__footer">
+          <span class="serve-card__name">Cavan Coffee</span>
+          <span class="serve-card__line">DANU over a fresh espresso. Let it float.</span>
+        </div>
+        <div class="serve-card__overlay" aria-hidden="true">
+          <span class="serve-card__overlay-title">How to have it</span>
+          <span class="serve-card__overlay-name">Cavan Coffee</span>
+          <div class="serve-card__overlay-steps">
+            <span class="serve-card__overlay-step">50ml DANU Irish Cream</span>
+            <span class="serve-card__overlay-step">Double espresso, freshly pulled</span>
+            <span class="serve-card__overlay-step">Pour DANU over a spoon to float</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ④ Soft Gold -->
+      <div class="serve-card" role="listitem">
+        <img class="serve-card__img" src="assets/images/serve-soft-gold.png" alt="Soft Gold" loading="lazy">
+        <div class="serve-card__footer">
+          <span class="serve-card__name">Soft Gold</span>
+          <span class="serve-card__line">Honey, lemon, ice. Someone always asks for a second.</span>
+        </div>
+        <div class="serve-card__overlay" aria-hidden="true">
+          <span class="serve-card__overlay-title">How to have it</span>
+          <span class="serve-card__overlay-name">Soft Gold</span>
+          <div class="serve-card__overlay-steps">
+            <span class="serve-card__overlay-step">50ml DANU Irish Cream</span>
+            <span class="serve-card__overlay-step">15ml honey syrup</span>
+            <span class="serve-card__overlay-step">10ml fresh lemon juice</span>
+            <span class="serve-card__overlay-step">Shake with ice, strain into a coupe</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ⑤ Panna Cotta -->
+      <div class="serve-card" role="listitem">
+        <img class="serve-card__img" src="assets/images/serve-panna-cotta.png" alt="Irish Cream Panna Cotta" loading="lazy">
+        <div class="serve-card__footer">
+          <span class="serve-card__name">Panna Cotta</span>
+          <span class="serve-card__line">A slow dessert, made softer.</span>
+        </div>
+        <div class="serve-card__overlay" aria-hidden="true">
+          <span class="serve-card__overlay-title">How to have it</span>
+          <span class="serve-card__overlay-name">Panna Cotta</span>
+          <div class="serve-card__overlay-steps">
+            <span class="serve-card__overlay-step">Set vanilla panna cotta, chilled</span>
+            <span class="serve-card__overlay-step">50ml DANU Irish Cream</span>
+            <span class="serve-card__overlay-step">Pour DANU over gently to pool</span>
+            <span class="serve-card__overlay-step">Serve immediately</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ⑥ Neat -->
+      <div class="serve-card" role="listitem">
+        <img class="serve-card__img" src="assets/images/serve-neat.png" alt="DANU neat" loading="lazy">
+        <div class="serve-card__footer">
+          <span class="serve-card__name">Neat</span>
+          <span class="serve-card__line">Some evenings, the pour is the whole occasion.</span>
+        </div>
+        <div class="serve-card__overlay" aria-hidden="true">
+          <span class="serve-card__overlay-title">How to have it</span>
+          <span class="serve-card__overlay-name">Neat</span>
+          <div class="serve-card__overlay-steps">
+            <span class="serve-card__overlay-step">50ml DANU Irish Cream</span>
+            <span class="serve-card__overlay-step">A glass you like holding</span>
+            <span class="serve-card__overlay-step">Room temperature or lightly chilled</span>
+            <span class="serve-card__overlay-step">No justification needed</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ⑦ Hot Chocolate -->
+      <div class="serve-card" role="listitem">
+        <img class="serve-card__img" src="assets/images/serve-hot-chocolate.png" alt="DANU hot chocolate" loading="lazy">
+        <div class="serve-card__footer">
+          <span class="serve-card__name">Hot Chocolate</span>
+          <span class="serve-card__line">Pour DANU into hot chocolate. Stay a while.</span>
+        </div>
+        <div class="serve-card__overlay" aria-hidden="true">
+          <span class="serve-card__overlay-title">How to have it</span>
+          <span class="serve-card__overlay-name">Hot Chocolate</span>
+          <div class="serve-card__overlay-steps">
+            <span class="serve-card__overlay-step">50ml DANU Irish Cream</span>
+            <span class="serve-card__overlay-step">Rich hot chocolate, freshly made</span>
+            <span class="serve-card__overlay-step">Pour DANU in, stir gently</span>
+            <span class="serve-card__overlay-step">No rush to finish it</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ⑧ Affogato -->
+      <div class="serve-card" role="listitem">
+        <img class="serve-card__img" src="assets/images/serve-affogato.png" alt="DANU affogato" loading="lazy">
+        <div class="serve-card__footer">
+          <span class="serve-card__name">Affogato</span>
+          <span class="serve-card__line">Vanilla ice cream, a pour of DANU. That's it.</span>
+        </div>
+        <div class="serve-card__overlay" aria-hidden="true">
+          <span class="serve-card__overlay-title">How to have it</span>
+          <span class="serve-card__overlay-name">Affogato</span>
+          <div class="serve-card__overlay-steps">
+            <span class="serve-card__overlay-step">50ml DANU Irish Cream</span>
+            <span class="serve-card__overlay-step">One scoop of vanilla ice cream</span>
+            <span class="serve-card__overlay-step">Pour DANU straight over the scoop</span>
+            <span class="serve-card__overlay-step">Serve immediately</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ⑨ Your Way (invitation card) -->
+      <div class="serve-intro-card" role="listitem" style="background:var(--blue-dark); justify-content:center; align-items:center; text-align:center;">
+        <p style="font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(1.4rem,2.2vw,1.8rem); font-style:italic; color:var(--cream); line-height:1.2; margin-bottom:16px;">And however<br>you pour it.</p>
+        <p style="font-size:0.68rem; letter-spacing:0.16em; color:rgba(245,239,229,0.45); font-family:Arial,sans-serif; text-transform:uppercase; margin-bottom:24px;">Your recipe belongs here</p>
+        <a href="#instagram-cta" style="font-size:0.63rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--cream); font-family:Arial,sans-serif; text-decoration:none; border-bottom:1px solid rgba(245,239,229,0.3); padding-bottom:2px;">Share yours →</a>
+      </div>
+
+    </div>
+    <!-- end slider -->
+
+    <!-- Hint text -->
+    <div class="container" style="padding-top:0; padding-bottom:0;">
+      <p style="font-size:0.62rem; letter-spacing:0.14em; color:var(--dark-dim); text-transform:uppercase; font-family:Arial,sans-serif; opacity:0.5; padding-bottom:clamp(48px,6vw,80px);">Hover a card to see how to pour it</p>
+    </div>
+
+  </div>
+  <!-- end serves-slider-wrap -->
+
+  <!-- ── BADGE DIVIDER ─────────────────────────────────────── -->
+  <div class="badge-divider badge-divider--warm">
+    <span class="badge-divider__line"></span>
+    <svg class="badge-divider__mark" viewBox="0 0 100 60" fill="none" aria-hidden="true">
+      <path d="M8 57 A42 42 0 0 1 92 57" stroke="currentColor" stroke-width="1"/>
+      <path d="M17 57 A33 33 0 0 1 83 57" stroke="currentColor" stroke-width="0.5" opacity="0.6"/>
+      <defs><path id="arc-c" d="M13 56 A37 37 0 0 1 87 56"/></defs>
+      <text font-family="Georgia,serif" font-size="7" fill="currentColor" letter-spacing="0.8">
+        <textPath href="#arc-c" startOffset="50%" text-anchor="middle">PRODUCT of IRELAND</textPath>
+      </text>
+      <text x="50" y="40" font-family="Georgia,serif" font-size="6" fill="currentColor" text-anchor="middle" font-style="italic">est.</text>
+      <text x="50" y="51" font-family="Georgia,serif" font-size="8" fill="currentColor" text-anchor="middle">2025</text>
+    </svg>
+    <span class="badge-divider__line"></span>
+  </div>
+
+  <!-- ── OCCASIONS ──────────────────────────────────────────── -->
+  <section class="section section-velvet">
+    <div class="container">
+      <div class="text-center mb-48">
+        <span class="eyebrow reveal">When to reach for it</span>
+        <h2 class="reveal">Stay a little<br>longer.</h2>
+      </div>
+      <div class="occasion-grid">
+        <div class="occasion-item reveal">
+          <h4>After dinner</h4>
+          <p>Neat or on ice. The conversation has slowed. Pour DANU.</p>
+        </div>
+        <div class="occasion-item reveal reveal-delay-1">
+          <h4>An evening gathering</h4>
+          <p>Gather Round in a jug on the table. The drink that means no one is standing by the kitchen alone.</p>
+        </div>
+        <div class="occasion-item reveal reveal-delay-2">
+          <h4>A solo moment</h4>
+          <p>Cavan Coffee on a Tuesday. No occasion, no apology. Just because.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── INSTAGRAM CTA ─────────────────────────────────────── -->
+  <section class="section section-dark" id="instagram-cta" style="text-align:center; scroll-margin-top:72px;">
+    <div class="container">
+      <span class="eyebrow reveal">Share yours</span>
+      <h2 class="reveal" style="margin-bottom:24px;">Pour it<br>your way.</h2>
+      <span class="line-h line-h--center reveal reveal-delay-1" style="background:rgba(234,222,166,0.3);"></span>
+      <p class="reveal reveal-delay-1" style="max-width:500px; margin:0 auto 14px; font-size:clamp(1rem,1.3vw,1.1rem);">
+        There are as many ways to enjoy DANU as there are people pouring it. Some are classic. Some are unexpected. All of them belong.
+      </p>
+      <p class="reveal reveal-delay-2" style="max-width:420px; margin:0 auto 44px; font-size:0.88rem; color:rgba(245,239,229,0.42);">
+        Show us how you have it. We're collecting the ways people actually pour DANU, and yours deserves to be in there.
+      </p>
+      <div style="display:inline-flex; gap:16px; flex-wrap:wrap; justify-content:center;" class="reveal reveal-delay-3">
+        <a href="#" class="btn btn-cream" aria-label="Share your DANU serve on Instagram (coming soon)">Share on Instagram</a>
+      </div>
+      <p class="reveal reveal-delay-3" style="margin-top:20px; font-size:0.62rem; letter-spacing:0.18em; color:rgba(245,239,229,0.2); text-transform:uppercase;">
+        Instagram coming soon. Watch this space.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── FOOTER CTA ─────────────────────────────────────────── -->
+  <section class="section section-cream" style="text-align:center;">
+    <div class="container">
+      <span class="eyebrow reveal">What goes into it</span>
+      <h2 class="reveal" style="margin-bottom:24px;">Real cream.<br>Real whiskey.</h2>
+      <span class="line-h line-h--center reveal reveal-delay-1"></span>
+      <p class="reveal reveal-delay-1" style="max-width:420px; margin:0 auto 40px; font-size:clamp(1rem,1.3vw,1.1rem); color:var(--dark-mid);">
+        County Cavan dairy. Fine Irish whiskey. Nothing else.
+      </p>
+      <div style="display:inline-flex; gap:16px; flex-wrap:wrap; justify-content:center;" class="reveal reveal-delay-2">
+        <a href="our-cream.html" class="btn btn-dark">Our Cream</a>
+        <a href="about.html" class="btn btn-outline">Stock DANU</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="assets/images/logo-white.png" alt="DANU">
+        <p>Real dairy cream from County Cavan. Fine Irish whiskey. Made in Ireland.</p>
+        <div class="footer__tagline">Smoother Moments.</div>
+      </div>
+      <div class="footer__col">
+        <h5>Discover</h5>
+        <ul>
+          <li><a href="our-cream.html">Our Cream</a></li>
+          <li><a href="cocktails.html">Serves</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>About</h5>
+        <ul>
+          <li><a href="about.html">Brand Story</a></li>
+          <li><a href="about.html#trade">Stock DANU</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Socials</h5>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2025 DANU Irish Cream. All Rights Reserved.</p>
+      <p>Drink Responsibly.</p>
+    </div>
+    <p class="footer__warning">
+      DANU Irish Cream Liqueur. 17% ALC/VOL. Drink responsibly. This site is intended for adults of legal drinking age only. Do not share with anyone under the legal drinking age.
+    </p>
+  </footer>
+
+  <script>
+    // Nav is always cream on this page — no scroll toggle needed
+    const nav = document.getElementById('mainNav');
+
+    // Hamburger
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    function closeMenu() {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    hamburger.addEventListener('click', () => {
+      const open = hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+
+    // Drag-to-scroll slider
+    (function () {
+      const slider = document.getElementById('servesSlider');
+      if (!slider) return;
+      let isDown = false, startX, scrollLeft;
+
+      slider.addEventListener('mousedown', (e) => {
+        isDown = true;
+        slider.classList.add('is-dragging');
+        startX = e.pageX - slider.offsetLeft;
+        scrollLeft = slider.scrollLeft;
+        e.preventDefault();
+      });
+      slider.addEventListener('mouseleave', () => {
+        isDown = false;
+        slider.classList.remove('is-dragging');
+      });
+      slider.addEventListener('mouseup', () => {
+        isDown = false;
+        slider.classList.remove('is-dragging');
+      });
+      slider.addEventListener('mousemove', (e) => {
+        if (!isDown) return;
+        const x = e.pageX - slider.offsetLeft;
+        const walk = (x - startX) * 1.4;
+        slider.scrollLeft = scrollLeft - walk;
+      });
+
+      // Touch: tap to reveal overlay on mobile
+      slider.querySelectorAll('.serve-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const alreadyTapped = card.classList.contains('tapped');
+          slider.querySelectorAll('.serve-card').forEach(c => c.classList.remove('tapped'));
+          if (!alreadyTapped) card.classList.add('tapped');
+        });
+      });
+    })();
+
+    // Reveal on scroll
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
